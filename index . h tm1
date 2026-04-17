@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Quiz</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      display: block;
+      margin: 10px auto;
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>What is 3² + 4?</h2>
+
+<button onclick="checkAnswer('a')">13</button>
+<button onclick="checkAnswer('b')">12</button>
+<button onclick="checkAnswer('c')">10</button>
+
+<p id="result"></p>
+
+<script>
+function checkAnswer(choice) {
+  if (choice === 'a') {
+    document.getElementById("result").innerText = "Correct! 🎉";
+  } else {
+    document.getElementById("result").innerText = "Wrong ❌";
+  }
+}
+</script>
+
+</body>
+</html>
